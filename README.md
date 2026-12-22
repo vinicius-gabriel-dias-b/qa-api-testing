@@ -1,2 +1,22 @@
-# qa-api-testing
-Projeto de testes de APIs REST utilizando Postman, com validação de requisições, respostas, e códigos HTTP.
+# QA API testing
+
+## Objetivos
+- Validar requisições HTTP;
+- Validar códigos de status;
+- Validar o corpo das respostas;
+- Elaborar testes positivos e negativos;
+- Documentar resultados.
+
+## Métodos HTTP
+- GET;
+- POST;
+- PUT;
+- PATCH;
+- DELETE.
+
+## Ferramentas
+- Postman
+- GitHub
+
+## Status
+Em desenvolvimento
